@@ -1,0 +1,10 @@
+[project]
+name = "bloody-path"
+version = "0.1.0"
+description = "3D first-person shooter realized with the help of raycasting."
+readme = "README.md"
+authors = [
+    { name = "Vlad Korneev", email = "veenrok@veenrok.com" }
+]
+requires-python = ">=3.13"
+dependencies = []
